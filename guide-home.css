@@ -1,0 +1,4 @@
+.guidebook-home{display:flex;justify-content:flex-end;padding:.25rem clamp(.65rem,2vw,1.2rem);border-bottom:1px solid var(--line,#394150)}
+.guidebook-home a{display:inline-flex;align-items:center;min-height:36px;padding:.1rem .65rem;border:1px solid var(--line,#394150);border-radius:.45rem;font-size:.875rem;font-weight:650;color:var(--text,#f0f2f6);text-decoration:none}
+.guidebook-home a:hover,.guidebook-home a:focus-visible{outline:2px solid currentColor;outline-offset:2px}
+@media print{.guidebook-home{display:none}}
